@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "id": "customer",
+      "name": "Customer",
+      "description": "Stores a person or organization receiving services.",
+      "fields": [
+        {
+          "name": "CustomerId",
+          "type": "string",
+          "description": "Unique customer identifier."
+        },
+        {
+          "name": "Email",
+          "type": "string",
+          "description": "Primary contact email address."
+        },
+        {
+          "name": "Status",
+          "type": "string",
+          "description": "Current customer lifecycle status."
+        }
+      ]
+    },
+    {
+      "id": "case",
+      "name": "Case",
+      "description": "Tracks a service request submitted by a customer.",
+      "fields": [
+        {
+          "name": "CaseId",
+          "type": "string",
+          "description": "Unique case identifier."
+        },
+        {
+          "name": "CustomerId",
+          "type": "string",
+          "description": "Identifier of the customer who submitted the case."
+        },
+        {
+          "name": "Priority",
+          "type": "string",
+          "description": "Operational priority assigned to the case."
+        }
+      ]
+    }
+  ]
+}
